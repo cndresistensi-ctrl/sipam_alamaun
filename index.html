@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf0">
+  <meta name="description" content="Ruang belajar seru untuk siswa kelas 3 SD: Matematika, Bahasa Indonesia, dan IPAS.">
+  <title>Ruang Pintar — Belajar Kelas 3</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Navigasi utama">
+      <a class="brand" href="#beranda" aria-label="Ruang Pintar, halaman beranda">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span>ruang<span class="brand-accent">pintar</span><small>Teman belajar kelas 3</small></span>
+      </a>
+      <p class="nav-caption">MENU</p>
+      <nav class="main-nav">
+        <button class="nav-link active" data-page="beranda"><span class="nav-icon">⌂</span>Beranda</button>
+        <button class="nav-link" data-page="materi"><span class="nav-icon">▤</span>Materi belajar</button>
+        <button class="nav-link" data-page="kuis"><span class="nav-icon">✎</span>Kuis seru</button>
+        <button class="nav-link" data-page="progres"><span class="nav-icon">▥</span>Progresku</button>
+      </nav>
+      <div class="sidebar-note">
+        <span class="note-star">✦</span>
+        <strong>Kamu hebat!</strong>
+        <p>Belajar sedikit demi sedikit, lama-lama jadi bisa.</p>
+        <span class="note-doodle" aria-hidden="true">☺</span>
+      </div>
+      <div class="sidebar-footer"><span class="online-dot"></span> Belajar kapan saja</div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="breadcrumb">Ruang belajar <span>/</span> <strong id="crumb-current">Beranda</strong></div>
+        <div class="student-chip"><span class="avatar" aria-hidden="true">🧒</span><span><strong>Teman Pintar</strong><small>Kelas 3 SD</small></span><span class="chip-sparkle">✦</span></div>
+      </header>
+
+      <section class="page active" id="page-beranda" aria-labelledby="welcome-title">
+        <div class="hero-card">
+          <div class="hero-copy">
+            <span class="eyebrow"><span class="sun-icon">☀</span> HARI INI ADALAH HARI YANG HEBAT</span>
+            <h1 id="welcome-title">Hai, Teman Pintar!<br><span>Siap belajar hal baru?</span></h1>
+            <p>Pilih pelajaran favoritmu dan mulai petualangan seru hari ini.</p>
+            <button class="button button-primary" data-go="materi">Mulai belajar <span aria-hidden="true">→</span></button>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="art-sun">☀</div><div class="art-book"><span>ABC</span><i>✦</i></div>
+            <div class="art-pencil">✏️</div><div class="art-plant">✿</div><div class="art-spark spark-one">✦</div><div class="art-spark spark-two">✧</div>
+            <div class="art-ground"></div>
+          </div>
+        </div>
+
+        <div class="section-heading"><div><span class="section-kicker">PILIH PETUALANGANMU</span><h2>Pelajaran hari ini</h2></div><button class="text-button" data-go="materi">Lihat semua <span>→</span></button></div>
+        <div class="subject-grid">
+          <button class="subject-card math-card" data-subject="matematika"><span class="subject-emoji">🔢</span><span class="subject-info"><strong>Matematika</strong><small>Berhitung jadi menyenangkan</small><span class="mini-progress"><i style="width:35%"></i></span></span><span class="card-arrow">↗</span></button>
+          <button class="subject-card language-card" data-subject="bahasa"><span class="subject-emoji">📚</span><span class="subject-info"><strong>Bahasa Indonesia</strong><small>Jago membaca dan bercerita</small><span class="mini-progress"><i style="width:55%"></i></span></span><span class="card-arrow">↗</span></button>
+          <button class="subject-card science-card" data-subject="ipas"><span class="subject-emoji">🌱</span><span class="subject-info"><strong>IPAS</strong><small>Jelajahi alam sekitar</small><span class="mini-progress"><i style="width:20%"></i></span></span><span class="card-arrow">↗</span></button>
+        </div>
+        <div class="bottom-grid">
+          <div class="daily-card"><div class="daily-icon">💡</div><div><span class="section-kicker">TAHUKAH KAMU?</span><h3>Fakta kecil, ilmu besar!</h3><p>Lebah punya lima mata. Dua mata besar di samping kepala dan tiga mata kecil di atasnya.</p><button class="text-button" id="new-fact">Fakta lainnya <span>↻</span></button></div></div>
+          <div class="streak-card"><div class="streak-top"><span class="streak-emoji">🔥</span><span class="streak-label">SEMANGAT BELAJAR</span></div><strong id="streak-count">0 hari</strong><p>Yuk, belajar hari ini untuk mulai membangun kebiasaan hebat!</p><div class="week-dots" aria-label="Hari belajar minggu ini"><span>S</span><span>S</span><span>R</span><span>K</span><span>J</span><span>S</span><span>M</span></div></div>
+        </div>
+      </section>
+
+      <section class="page" id="page-materi" aria-labelledby="materi-title">
+        <div class="page-heading"><span class="section-kicker">BELAJAR DENGAN CARA SERU</span><h1 id="materi-title">Materi belajar</h1><p>Pilih mata pelajaran, lalu temukan hal-hal baru yang menarik.</p></div>
+        <div class="filter-row" role="group" aria-label="Pilih mata pelajaran"><button class="filter-button selected" data-filter="semua">Semua</button><button class="filter-button" data-filter="matematika">🔢 Matematika</button><button class="filter-button" data-filter="bahasa">📚 Bahasa Indonesia</button><button class="filter-button" data-filter="ipas">🌱 IPAS</button></div>
+        <div class="lesson-grid" id="lesson-grid"></div>
+      </section>
+
+      <section class="page" id="page-kuis" aria-labelledby="kuis-title">
+        <div class="page-heading"><span class="section-kicker">UJI PENGETAHUANMU</span><h1 id="kuis-title">Kuis seru <span class="title-emoji">✏️</span></h1><p>Jawab pertanyaan dengan santai. Salah tidak apa-apa, kita belajar bersama!</p></div>
+        <div class="quiz-layout">
+          <div class="quiz-main" id="quiz-container"></div>
+          <aside class="quiz-side"><div class="quiz-tip-icon">🌟</div><span class="section-kicker">INGAT YA!</span><h3>Pelan-pelan saja</h3><p>Baca soalnya baik-baik. Setiap jawaban adalah kesempatan untuk belajar.</p><div class="tip-doodle">✦ ✧ ✦</div></aside>
+        </div>
+      </section>
+
+      <section class="page" id="page-progres" aria-labelledby="progres-title">
+        <div class="page-heading"><span class="section-kicker">SETIAP LANGKAH ITU BERARTI</span><h1 id="progres-title">Progres belajarku</h1><p>Lihat semua hal hebat yang sudah kamu lakukan.</p></div>
+        <div class="stats-grid"><div class="stat-card stat-purple"><span>✅</span><small>Kuis selesai</small><strong id="stat-quizzes">0</strong><em>terus berlatih!</em></div><div class="stat-card stat-yellow"><span>⭐</span><small>Jawaban benar</small><strong id="stat-correct">0</strong><em>bintang untukmu!</em></div><div class="stat-card stat-green"><span>📖</span><small>Materi dibaca</small><strong id="stat-lessons">0</strong><em>makin banyak tahu!</em></div></div>
+        <div class="progress-panel"><div class="section-heading"><div><span class="section-kicker">PETUALANGAN PELAJARAN</span><h2>Perjalananmu</h2></div><span class="journey-badge">🌈 Terus semangat!</span></div><div id="subject-progress"></div></div>
+        <div class="encouragement"><span>🏆</span><div><strong>Usaha kerasmu luar biasa!</strong><p>Setiap kali kamu mencoba, kamu sedang tumbuh menjadi lebih pintar.</p></div><span class="encourage-spark">✦</span></div>
+      </section>
+
+      <footer class="site-footer"><span>Made with <b>♥</b> for curious learners</span><span>Ruang Pintar · Kelas 3 SD</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
